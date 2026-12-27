@@ -27,7 +27,6 @@ SCRATCH.md
 *.pem
 *.key
 
-#TODO
 # Python-generated files
 __pycache__/
 *.py[oc]
