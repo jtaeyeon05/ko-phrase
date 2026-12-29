@@ -281,7 +281,7 @@ if __name__ == "__main__":
     parser.add_argument("-o", "--output", type=Path, default=Path("./src/ko_phrase/data/words.json"), help="words.json 파일 저장 경로")
     parser.add_argument("--raw-dir", type=Path, default=Path("./data/raw"), help="jsonl 형식의 비가공 입력 데이터 폴더 경로")
     parser.add_argument("--ban-file", type=Path, default=Path("./data/ban.json"), help="차단할 단어/태그/카테고리/주제를 담은 ban.json 데이터 파일 경로")
-    parser.add_argument("--log", type=argparse.BooleanOptionalAction, default=True, help="로그를 보여줄지 여부")
+    parser.add_argument("--log", action=argparse.BooleanOptionalAction, default=True, help="로그를 보여줄지 여부")
     parser.add_argument("--log-level", choices=["NOTSET", "DEBUG", "INFO", "WARNING", "ERROR", "CRITICAL"], default="INFO", help="보여줄 로그 레벨")
     parser.add_argument("--word-types", choices=["adnomial_adj", "conjunctive_adj", "adv", "noun", "adnomial_verb", "conjunctive_verb"], nargs="+", default=["adnomial_adj", "conjunctive_adj", "adv", "noun", "adnomial_verb", "conjunctive_verb"], help="포함할 값들")
 
