@@ -25,9 +25,9 @@ def _build_parser() -> argparse.ArgumentParser:
     )
 
     parser.add_argument("-n", "--count", type=int, default=1, help="생성할 구절 개수(기본값: 1)")
-    parser.add_argument("--has-adv", action=argparse.BooleanOptionalAction, default=True, help="구절에 부사를 포함할 지 결정하는 값(기본값: True)")
-    parser.add_argument("--mod-count", type=int, default=2, help="구절에 포함할 관형사 개수(기본값: 2)")
-    parser.add_argument("--mod-kinds", choices=["adj", "verb"], nargs="*", default=["adj", "verb"], help="구절에 포함할 관형사 종류(기본값: [\"adj\", \"verb\"])")
+    parser.add_argument("--has-adv", action=argparse.BooleanOptionalAction, default=True, help="구절에 부사를 포함할지 결정하는 값(기본값: True)")
+    parser.add_argument("--mod-count", type=int, default=2, help="구절에 포함할 수식어 개수(기본값: 2)")
+    parser.add_argument("--mod-kinds", choices=["adj", "verb"], nargs="*", default=["adj", "verb"], help="구절에 포함할 수식어 종류(기본값: [\"adj\", \"verb\"])")
     parser.add_argument("--hex-len", type=int, default=0, help="구절에 포함할 16진수 난수 구분자 길이(기본값: 0)")
     parser.add_argument("--separator", type=str, default="-", help="구절 내에서 단어와 단어 사이를 구분할 때 사용할 문자(기본값: \"-\")")
     parser.add_argument("--seed", type=_optional_int, default=None, help="구절 생성에 사용할 시드값(기본값: None(랜덤))")
