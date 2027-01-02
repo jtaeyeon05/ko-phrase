@@ -1,6 +1,6 @@
 [project]
 name = "ko-phrase"
-version = "0.1.0"
+version = "0.1.1"
 description = "한국어 랜덤 구절 생성"
 readme = "README.md"
 license = "MIT"
